@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2771bc7abd8407f874aee61525c2497, type: 3}
+  m_Name: Ranger
+  m_EditorClassIdentifier: Assembly-CSharp::RangerClassSO
+  classId: ranger
+  displayName: Ranger
+  towerType: 1
+  breakpointChoices: []
+  baseHp: 100
+  baseDamage: 1
+  baseAttackSpeed: 1
+  baseRange: 2
+  startingAbility: {fileID: 11400000, guid: c5f491b6b110eda4cbbd8b2dcfad2b1d, type: 2}
+  level3Options:
+  - {fileID: 11400000, guid: 715a78961c89a264dacab17c434acf88, type: 2}
+  - {fileID: 11400000, guid: bee1d1de686b6e343934a192d6fdaf03, type: 2}
+  level6Options:
+  - {fileID: 11400000, guid: 590a5037d4ca4bc4fad936fcdf0a64d3, type: 2}
+  - {fileID: 11400000, guid: ca646d5bc3e8d7342be564570314a069, type: 2}
+  level9Options:
+  - {fileID: 11400000, guid: 590a5037d4ca4bc4fad936fcdf0a64d3, type: 2}
+  - {fileID: 11400000, guid: 0f133e93ef367b0418f54fb6504ecb8d, type: 2}
+  level12Options:
+  - {fileID: 11400000, guid: 8ea83d35ba4775e40afb7e570b90fce5, type: 2}
+  - {fileID: 11400000, guid: da04b904c11f8914c9ddb0fdb7095b5e, type: 2}
+  perLevelScaling:
+  - level: 2
+    damagePercent: 0.05
+    hpPercent: 0
+    attackSpeedPercent: 0.1
+    critChanceAdd: 0
+    extraTargets: 0
+  - level: 3
+    damagePercent: 0.1
+    hpPercent: 0.1
+    attackSpeedPercent: 0.1
+    critChanceAdd: 0
+    extraTargets: 0
+  - level: 4
+    damagePercent: 0.05
+    hpPercent: 0
+    attackSpeedPercent: 0.1
+    critChanceAdd: 0
+    extraTargets: 0
+  - level: 5
+    damagePercent: 0.05
+    hpPercent: 0
+    attackSpeedPercent: 0.1
+    critChanceAdd: 0
+    extraTargets: 0
+  - level: 6
+    damagePercent: 0.1
+    hpPercent: 0.1
+    attackSpeedPercent: 0.15
+    critChanceAdd: 0
+    extraTargets: 0
+  - level: 7
+    damagePercent: 0.05
+    hpPercent: 0
+    attackSpeedPercent: 0.1
+    critChanceAdd: 0
+    extraTargets: 0
+  - level: 8
+    damagePercent: 0.05
+    hpPercent: 0
+    attackSpeedPercent: 0.1
+    critChanceAdd: 0
+    extraTargets: 0
+  - level: 9
+    damagePercent: 0.1
+    hpPercent: 0.1
+    attackSpeedPercent: 0.15
+    critChanceAdd: 0
+    extraTargets: 0
+  - level: 10
+    damagePercent: 0.05
+    hpPercent: 0
+    attackSpeedPercent: 0.1
+    critChanceAdd: 0
+    extraTargets: 0
+  - level: 11
+    damagePercent: 0.05
+    hpPercent: 0
+    attackSpeedPercent: 0.1
+    critChanceAdd: 0
+    extraTargets: 0
+  - level: 12
+    damagePercent: 0.1
+    hpPercent: 0.1
+    attackSpeedPercent: 0.15
+    critChanceAdd: 0
+    extraTargets: 0
